@@ -1,0 +1,7 @@
+%I A271490 #69 Dec 26 2026 11:20:32
+%N A271490 Size of largest subset of points of n X n grid such that no two points are at the same distance.
+%e A271490 From _Ehit Dinesh Agarwal_, May 28 2020: (Start)
+%e A271490 An 11 X 11 grid has only two subsets of size 10, barring symmetry: {(0,0), (0,2), (0,3), (0,7), (1,10), (5,4), (6,0), (8,7), (9,8), (10, 10)} and {(0,0), (0,6), (0,7), (1,2), (4,10), (7,8), (7,10), (9,2), (9,6), (10,5)}.
+%e A271490 A 12 x 13 grid has only four subsets of size 11, barring symmetry: {(0,0), (0,1), (0,9), (0,12), (2,0), (5,3), (6,12), (7,0), (8,4), (10,10), (11,11)}. (End)
+%e A271490 From _Zichuan Jiang_, Dec 26 2026: (Start)
+%e A271490 There is no 15-point subset of {0,...,17}^2 whose 105 pairwise squared distances are distinct (exhaustive search). A 14-point example is {(0,4), (0,11), (1,0), (2,1), (6,8), (6,13), (10,3), (12,14), (14,1), (15,17), (17,2), (17,8), (17,16), (17,17)}; its 91 pairwise squared distances are distinct. (End)

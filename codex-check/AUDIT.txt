@@ -1,0 +1,13 @@
+== rollout-2026-12-27T14-12-15-01a2b8ea-f413-7d02-a7a8-771d680929b3.jsonl
+   tool calls: 9
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+== rollout-2026-12-27T14-14-42-01a2b8ed-34a1-7072-8de9-bc947d758f9e.jsonl
+   tool calls: 1
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 0
+RESULT: CLEAN (2 transcript(s))

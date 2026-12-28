@@ -1,0 +1,7 @@
+N=18 K=15 units-total=25690 rechecked: match=20 differ=0 nodes=320010008
+N=18 K=15 units-total=25690 rechecked: match=20 differ=0 nodes=1128699492
+N=18 K=15 units-total=25690 rechecked: match=20 differ=0 nodes=1504315818
+N=18 K=15 units-total=25690 rechecked: match=20 differ=0 nodes=1447877072
+N=18 K=15 units-total=25690 rechecked: match=20 differ=0 nodes=1751327804
+recount done
+

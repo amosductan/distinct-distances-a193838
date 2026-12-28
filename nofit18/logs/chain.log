@@ -1,0 +1,60 @@
+start N=4 K=5 Sun Dec 27 23:12:50 EST 2026
+N=4 K=5 units=44 ran=44 nodes=62 solutions=0 wall=1.2s cpu=0.0s
+levels 3:44 4:18 5:0
+start N=6 K=7 Sun Dec 27 23:12:52 EST 2026
+N=6 K=7 units=201 ran=201 nodes=1708 solutions=0 wall=3.8s cpu=0.0s
+levels 3:201 4:1507 5:0 6:0 7:0
+start N=8 K=8 Sun Dec 27 23:12:56 EST 2026
+N=8 K=8 units=1656 ran=1656 nodes=67058 solutions=0 wall=25.8s cpu=0.0s
+levels 3:1656 4:17918 5:33079 6:14161 7:244 8:0
+start N=10 K=10 Sun Dec 27 23:13:22 EST 2026
+N=10 K=10 units=1114 ran=1114 nodes=576544 solutions=0 wall=15.8s cpu=0.0s
+levels 3:1114 4:33606 5:200704 6:287456 7:53236 8:428 9:0 10:0
+start N=12 K=11 Sun Dec 27 23:13:38 EST 2026
+start N=4 K=5 Sun Dec 27 23:14:17 EST 2026
+N=4 K=5 units=44 ran=44 nodes=62 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0
+start N=6 K=7 Sun Dec 27 23:14:17 EST 2026
+N=6 K=7 units=201 ran=201 nodes=1708 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0
+start N=8 K=8 Sun Dec 27 23:14:18 EST 2026
+N=8 K=8 units=1656 ran=1656 nodes=67058 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0
+start N=10 K=10 Sun Dec 27 23:14:18 EST 2026
+N=10 K=10 units=1114 ran=1114 nodes=576544 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0
+start N=12 K=11 Sun Dec 27 23:14:18 EST 2026
+N=12 K=11 units=6797 ran=6797 nodes=79015581 solutions=0 wall=0.4s cpu=1.8s
+levels 3:4863 4:108960 5:2646555 6:20053857 7:29452197 8:4055564 9:25271 10:5 11:0
+start N=14 K=12 Sun Dec 27 23:14:19 EST 2026
+N=14 K=12 units=11326 ran=11326 nodes=3524983487 solutions=0 wall=21.9s cpu=109.6s
+levels 3:11326 4:674817 5:15370701 6:285812551 7:1516001358 8:1544233973 9:162103287 10:775093 11:381 12:0
+start N=16 K=14 Sun Dec 27 23:14:41 EST 2026
+N=16 K=14 units=4938 ran=4938 nodes=36112222464 solutions=0 wall=335.7s cpu=1677.7s
+levels 3:4938 4:304155 5:18497838 6:593827328 7:5202911157 8:18940760606 9:10821990596 10:533246384 11:679403 12:59 13:0 14:0
+start N=18 K=15 Sun Dec 27 23:20:17 EST 2026
+start N=4 K=5 Mon Dec 28 00:10:14 EST 2026
+N=4 K=5 units=44 ran=44 nodes=62 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0
+start N=6 K=7 Mon Dec 28 00:10:14 EST 2026
+N=6 K=7 units=201 ran=201 nodes=1708 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0
+start N=8 K=8 Mon Dec 28 00:10:15 EST 2026
+N=8 K=8 units=1656 ran=1656 nodes=67058 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0
+start N=10 K=10 Mon Dec 28 00:10:16 EST 2026
+N=10 K=10 units=1114 ran=1114 nodes=576544 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0
+start N=12 K=11 Mon Dec 28 00:10:17 EST 2026
+N=12 K=11 units=6797 ran=6797 nodes=79015581 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+start N=14 K=12 Mon Dec 28 00:10:17 EST 2026
+N=14 K=12 units=11326 ran=11326 nodes=3524983487 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0
+start N=16 K=14 Mon Dec 28 00:10:18 EST 2026
+N=16 K=14 units=4938 ran=4938 nodes=36112222464 solutions=0 wall=0.0s cpu=0.0s
+levels 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0
+start N=18 K=15 Mon Dec 28 00:10:19 EST 2026
+N=18 K=15 units=25690 ran=25690 nodes=2124523199522 solutions=0 wall=16903.4s cpu=84494.4s
+levels 3:22585 4:889121 5:58567536 6:3195381543 7:74514301901 8:472210637608 9:1024658699324 10:281896277488 11:5406157296 12:5054098 13:421 14:0 15:0
+CHAIN DONE Mon Dec 28 04:52:03 EST 2026

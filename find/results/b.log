@@ -1,0 +1,10 @@
+chunk 0 start N=19 K=15 width=5000 noise=0.1 seed=4000 2026-12-27 13:04:44 ET
+END beam N=19 K=15 W=5000 noise=0.10 secs=1801.6 runs=510 hits=0 stopped-at 12:390 13:120
+chunk 0 end 2026-12-27 13:34:50 ET
+chunk 1 start N=19 K=15 width=5000 noise=0.1 seed=4001 2026-12-27 13:34:51 ET
+END beam N=19 K=15 W=5000 noise=0.10 secs=1801.2 runs=359 hits=0 stopped-at 12:273 13:86
+chunk 1 end 2026-12-27 14:04:56 ET
+chunk 2 start N=19 K=15 width=5000 noise=0.1 seed=4002 2026-12-27 14:04:56 ET
+HIT N=19 K=15 t=273.90 0,5 16,16 18,18 1,0 15,18 6,2 6,3 9,0 0,3 14,7 1,18 13,0 10,12 1,13 0,14
+END beam N=19 K=15 W=5000 noise=0.10 secs=273.9 runs=119 hits=1 stopped-at 12:88 13:30
+hit 2026-12-27 14:09:32 ET
